@@ -1,5 +1,13 @@
 [
  {
+  "titolo": "Aglio McDonald's: c'è, ma non ve lo dicono",
+  "url": "/articoli/aglio-mcdonalds-dove-si-nasconde-nel-menu/",
+  "data": "2026-12-01",
+  "dataIT": "1 dicembre 2026",
+  "estratto": "L'aglio McDonald's c'è, ma solo nel pollo, nel piccante e in poche salse. E dove non compare in etichetta, spesso è nascosto dietro una parola sola: spezie.",
+  "immagine": ""
+ },
+ {
   "titolo": "Fabio De Piazza entra nel Comitato Scientifico",
   "url": "/articoli/fabio-de-piazza-comitato-scientifico/",
   "data": "2026-11-12",
@@ -14,13 +22,5 @@
   "dataIT": "10 novembre 2026",
   "estratto": "Sabato 5 dicembre, a Marudo, la prima serata di Vampiri a Tavola: quattro portate, quattro agli, il cuoco Alessandro Lochi e il Gran Vampiro.",
   "immagine": "/articoli/img/vampiri-a-tavola-copertina-800.webp"
- },
- {
-  "titolo": "La Prima Notte di Vampiri Italiani",
-  "url": "/articoli/la-prima-notte-di-vampiri-italiani/",
-  "data": "2026-11-05",
-  "dataIT": "5 novembre 2026",
-  "estratto": "Sabato 31 ottobre, notte di Halloween, Vampiri Italiani ha aperto al pubblico il Covo di Songavazzo. Tre assaggi, una chiusura e una pasta che nessuno aveva annunciato.",
-  "immagine": "/articoli/img/la-prima-notte-libro-ospiti-800.webp"
  }
 ]
