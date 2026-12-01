@@ -4,6 +4,8 @@ data: 2026-12-01
 categorie: ["Etichette e mercato"]
 tag: ["aglio", "mcdonald's", "etichette", "fast food", "ingredienti"]
 sommario: "L'aglio McDonald's c'è, ma solo nel pollo, nel piccante e in poche salse. E dove non compare in etichetta, spesso è nascosto dietro una parola sola: spezie."
+copertina: aglio-mcdonalds-confezione.jpg
+alt_copertina: "Una testa d'aglio accanto a una confezione di McDonald's su un tavolo"
 ---
 Il cartello unico degli ingredienti di McDonald's Italia è pubblico e scaricabile: trentuno pagine, revisione 5 gennaio 2026. Ci ho cercato l'aglio.
 
