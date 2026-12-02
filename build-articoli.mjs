@@ -199,7 +199,7 @@ function pagina({ titolo, descrizione, url, corpo, og = `${SITO}/og-vampiri.jpg?
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${og}">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Playfair+Display:ital,wght@0,700;0,900;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${CSS_BASE}">
 <link rel="stylesheet" href="${CSS_ART}">
 ${extraHead}
@@ -303,6 +303,7 @@ function leggiPuntate() {
     puntate.push({
       titolo: String(p.titolo), data: d, descrizione: p.descrizione ? String(p.descrizione).trim() : '',
       link: p.link ? String(p.link).trim() : '',
+      ora: p.ora ? String(p.ora).trim() : '',
     });
   }
   return puntate.sort((a, b) => b.data - a.data);
@@ -322,20 +323,48 @@ function puntataHTML(p, futura) {
   </article>`;
 }
 
+
+// microfono della testata «In radio» (stesso disegno del cartello Instagram)
+const MICROFONO = `<svg class="radio-mic" viewBox="0 0 440 500" aria-hidden="true">
+  <defs>
+    <pattern id="mic-grata" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#c99a45"/><path d="M0 0H12M0 0V12" stroke="#8a6224" stroke-width="2"/></pattern>
+    <linearGradient id="mic-luce" x1="0" x2="1"><stop offset="0" stop-color="#f3d488" stop-opacity=".55"/><stop offset=".5" stop-color="#f3d488" stop-opacity="0"/><stop offset="1" stop-color="#5a3a10" stop-opacity=".35"/></linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="butt">
+    <path d="M45 50 Q0 140 45 230" stroke="#7a1616" stroke-width="10"/>
+    <path d="M90 72 Q60 140 90 208" stroke="#b42222" stroke-width="10"/>
+    <path d="M395 50 Q440 140 395 230" stroke="#7a1616" stroke-width="10"/>
+    <path d="M350 72 Q380 140 350 208" stroke="#b42222" stroke-width="10"/>
+  </g>
+  <rect x="143" y="2" width="154" height="280" rx="77" fill="url(#mic-grata)" stroke="#f3d488" stroke-width="4"/>
+  <rect x="143" y="2" width="154" height="280" rx="77" fill="url(#mic-luce)"/>
+  <rect x="125" y="132" width="190" height="30" rx="6" fill="#070707" stroke="#e9c46a" stroke-width="3"/>
+  <path d="M93 136 V200 A127 127 0 0 0 347 200 V136" fill="none" stroke="#e9c46a" stroke-width="16"/>
+  <rect x="211" y="320" width="18" height="146" fill="#e9c46a"/>
+  <rect x="120" y="460" width="200" height="22" rx="11" fill="#e9c46a"/>
+</svg>`;
+
 function paginaRadio(puntate) {
   const oggi = new Date(); oggi.setUTCHours(0, 0, 0, 0);
   const future = puntate.filter((p) => p.data > oggi).reverse(); // la più vicina per prima
   const passate = puntate.filter((p) => p.data <= oggi);
+  const GIORNI = ['Domenica', 'Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabato'];
+  const quando = future.length
+    ? `Prossima puntata · ${GIORNI[future[0].data.getUTCDay()]} ${dataIT(future[0].data).replace(/ \d{4}$/, '')}${future[0].ora ? ` · ore ${esc(future[0].ora)}` : ''}`
+    : 'Una puntata ogni settimana';
   const corpo = `<main class="pagina"><div class="pagina-inner radio">
   <header class="radio-testa">
-    <div class="section-eyebrow">L'aglio in onda</div>
-    <h1 class="section-title">In radio</h1>
-    <p class="radio-intro">Luca Scainelli racconta l'aglio italiano, una puntata alla volta. Qui trovi tutte le puntate da riascoltare.</p>
-    <dl class="radio-scheda">
-      <div><dt>Programma</dt><dd>Segreti in Tavola</dd></div>
-      <div><dt>Conduce</dt><dd>Francesca Romana Barberini</dd></div>
-      <div><dt>Radio</dt><dd><a href="https://www.dimensionesuonosoft.it/" target="_blank" rel="noopener">Dimensione Suono Soft</a></dd></div>
-    </dl>
+    <div class="radio-cartello">
+      ${MICROFONO}
+      <div class="radio-eyebrow">L'aglio in onda</div>
+      <h1 class="radio-titolo">In radio</h1>
+      <p class="radio-programma">Segreti in Tavola</p>
+      <p class="radio-emittente"><a href="https://www.dimensionesuonosoft.it/" target="_blank" rel="noopener">Radio Dimensione Suono Soft</a></p>
+      <div class="radio-filetto"></div>
+      <p class="radio-quando">${quando}</p>
+      <p class="radio-firma">Vampiri <span>Italiani</span></p>
+    </div>
+    <p class="radio-intro">Luca Scainelli racconta l'aglio italiano a Francesca Romana Barberini, una puntata alla volta. Qui trovi tutte le puntate da riascoltare.</p>
   </header>
   ${future.length ? `<section class="puntate-gruppo"><h2 class="puntate-etichetta">Prossima puntata</h2>${future.map((p) => puntataHTML(p, true)).join('')}</section>` : ''}
   ${passate.length
