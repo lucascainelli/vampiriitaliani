@@ -141,6 +141,19 @@
 /* pagina In radio: elenco puntate */
 .radio { max-width: 860px; }
 .radio-testa { text-align: center; margin-bottom: 3.6rem; }
+.radio-cartello { position: relative; padding: 3.4rem 1.6rem 2.6rem; border: 1px solid rgba(201,168,76,.55); outline: 1px solid rgba(201,168,76,.28); outline-offset: -10px;
+  background: radial-gradient(ellipse 60% 48% at 50% 30%, #6e1210 0%, #3a0a08 45%, #0b0606 78%); margin-bottom: 2.4rem; }
+.radio-mic { display: block; width: min(300px, 62%); height: auto; margin: 0 auto 2.6rem; }
+.radio-eyebrow { font-family: 'Playfair Display', serif; font-size: .95rem; letter-spacing: .5em; text-transform: uppercase; color: var(--gold); opacity: .85; margin-bottom: 1.4rem; padding-left: .5em; }
+.radio-titolo { font-family: 'Playfair Display', serif; font-weight: 900; font-size: clamp(3.4rem, 11vw, 6.4rem); line-height: .95; color: #f3ece1; text-transform: uppercase; margin: 0 0 .6rem; }
+.radio-programma { font-family: 'Playfair Display', serif; font-style: italic; font-size: clamp(1.9rem, 4.6vw, 2.8rem); color: #f3ece1; margin: 0 0 .3rem; }
+.radio-emittente { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.15rem, 3.2vw, 1.9rem); margin: 0; }
+.radio-emittente a { color: #f3ece1; text-decoration: none; }
+.radio-emittente a:hover { color: var(--gold-light); }
+.radio-filetto { width: 200px; max-width: 50%; height: 1px; background: rgba(201,168,76,.7); margin: 1.8rem auto; }
+.radio-quando { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.15rem, 3vw, 1.7rem); color: #e2b65c; margin: 0 0 1.8rem; }
+.radio-firma { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.3rem, 3.2vw, 1.9rem); letter-spacing: .2em; text-transform: uppercase; color: #f3ece1; margin: 0; }
+.radio-firma span { color: #d1302a; }
 .radio-testa .section-eyebrow { color: var(--gold-light); font-size: .85rem; letter-spacing: .38em; margin-bottom: 1.4rem; }
 .radio-testa .section-eyebrow::before, .radio-testa .section-eyebrow::after { font-size: .75rem; }
 .radio-testa .section-title { font-size: clamp(2.4rem, 6vw, 3.6rem); margin-bottom: 1.4rem; }
