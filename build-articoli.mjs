@@ -304,8 +304,15 @@ function leggiPuntate() {
       titolo: String(p.titolo), data: d, descrizione: p.descrizione ? String(p.descrizione).trim() : '',
       link: p.link ? String(p.link).trim() : '',
       ora: p.ora ? String(p.ora).trim() : '',
+      foto: p.foto ? String(p.foto).trim() : '',
     });
   }
+  // senza «foto»: ogni puntata prende dalla scorta la prima non ancora usata, in ordine di data
+  const SCORTA = 'assets/radio/scorta';
+  const libere = fs.existsSync(SCORTA)
+    ? fs.readdirSync(SCORTA).filter((f) => /\.(jpe?g|png|webp)$/i.test(f)).sort().map((f) => `/${SCORTA}/${f}`).filter((f) => !puntate.some((p) => p.foto === f))
+    : [];
+  for (const p of [...puntate].sort((a, b) => a.data - b.data)) if (!p.foto) p.foto = libere.shift() || '';
   return puntate.sort((a, b) => b.data - a.data);
 }
 
@@ -314,6 +321,7 @@ function puntataHTML(p, futura) {
     ? `<a class="btn-primary" href="${esc(p.link)}" target="_blank" rel="noopener"><span>${futura ? 'Vai alla pagina' : 'Ascolta la puntata'}</span></a>`
     : '';
   return `<article class="puntata${futura ? ' futura' : ''}">
+    ${p.foto ? `<img class="puntata-foto" src="${esc(p.foto)}" alt="" loading="lazy">` : ''}
     <div class="puntata-data"><time datetime="${dataISO(p.data)}">${futura ? 'In onda il ' : ''}${dataIT(p.data)}</time></div>
     <div class="puntata-corpo">
       <h2 class="puntata-titolo">${esc(p.titolo)}</h2>

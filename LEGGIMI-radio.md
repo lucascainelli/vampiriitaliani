@@ -23,6 +23,9 @@ Le puntate stanno tutte in un solo file: `contenuti/radio.yml`. Al salvataggio G
 3. Premi **Commit changes**.
 
 Regole:
+- **Foto**: se non la indichi, la puntata prende da sola la prima libera in `assets/radio/scorta/` (in ordine di nome).
+  Aggiungi lì nuove foto di aglio con nomi progressivi (`04.jpg`, `05.jpg`…) senza rinominare o togliere le vecchie.
+  Per sceglierne una precisa: caricala in `assets/radio/` e aggiungi `foto: /assets/radio/nome.jpg`.
 - **Rientri**: il trattino `-` va con due spazi davanti, le altre righe con quattro. Gli spazi contano, i tab no.
 - **Data** nel formato `AAAA-MM-GG`.
 - **Virgolette** attorno a titolo e descrizione (soprattutto se c'è un `:`). Se dentro al testo servono le virgolette, usa «caporali».

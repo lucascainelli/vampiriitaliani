@@ -170,6 +170,7 @@
 .puntate-etichetta::before, .puntate-etichetta::after { content: ''; flex: 1; height: 1px; background: rgba(201,168,76,.35); }
 .puntata { display: grid; grid-template-columns: 10rem 1fr; gap: 2rem; padding: 2.2rem 2.4rem; background: var(--near-black); border: 1px solid rgba(201,168,76,.28); }
 .puntata + .puntata { margin-top: 1.2rem; }
+.puntata-foto { grid-column: 1 / -1; display: block; width: calc(100% + 4.8rem); max-width: none; margin: -2.2rem -2.4rem 0; aspect-ratio: 2 / 1; object-fit: cover; border-bottom: 1px solid rgba(201,168,76,.4); }
 .puntata.futura { border-color: var(--gold); background: rgba(139,0,0,.14); box-shadow: 0 0 40px rgba(201,168,76,.1); }
 .puntata-data { font-family: 'Cinzel', serif; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-light); line-height: 1.6; padding-top: .35rem; }
 .puntata-titolo { font-family: 'Cinzel', serif; font-size: 1.45rem; line-height: 1.35; color: var(--parchment); font-weight: 600; margin-bottom: .9rem; }
@@ -182,4 +183,5 @@
   .radio-scheda > div + div { border-left: 0; border-top: 1px solid rgba(201,168,76,.3); }
   .puntata { grid-template-columns: 1fr; gap: .7rem; padding: 1.7rem 1.4rem; }
   .puntata-testo { font-size: 1.3rem; }
+  .puntata-foto { width: calc(100% + 2.8rem); margin: -1.7rem -1.4rem .6rem; aspect-ratio: 16 / 10; }
 }

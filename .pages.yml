@@ -40,4 +40,5 @@ content:
           - { name: titolo, label: Titolo della puntata, type: string, required: true }
           - { name: descrizione, label: Descrizione (due o tre righe), type: text }
           - { name: link, label: Link alla pagina della puntata sul sito della radio, type: string }
+          - { name: foto, label: "Foto (indirizzo, es. /assets/radio/2026-12-16.jpg)", type: string }
           - { name: bozza, label: Bozza (non pubblicare), type: boolean }
