@@ -1,5 +1,13 @@
 [
  {
+  "titolo": "L'aglio in onda",
+  "url": "/articoli/l-aglio-in-onda/",
+  "data": "2026-12-05",
+  "dataIT": "5 dicembre 2026",
+  "estratto": "Ogni settimana, su Radio Dimensione Suono Soft, i Vampiri Italiani portano l'aglio a Segreti in Tavola, con Francesca Romana Barberini.",
+  "immagine": "/articoli/img/vampiri-in-radio-segreti-in-tavola-800.webp"
+ },
+ {
   "titolo": "Aglio McDonald's: c'è, ma non ve lo dicono",
   "url": "/articoli/aglio-mcdonalds-dove-si-nasconde-nel-menu/",
   "data": "2026-12-01",
@@ -14,13 +22,5 @@
   "dataIT": "12 novembre 2026",
   "estratto": "Il professore di Scienza dell'Alimentazione della Scuola Alberghiera APF Valtellina di Sondalo è il nuovo membro del Comitato Scientifico di Vampiri Italiani.",
   "immagine": "/articoli/img/fabio-de-piazza-copertina-800.webp"
- },
- {
-  "titolo": "Vampiri a Tavola: la prima cena è il 5 dicembre",
-  "url": "/articoli/vampiri-a-tavola-prima-cena-5-dicembre/",
-  "data": "2026-11-10",
-  "dataIT": "10 novembre 2026",
-  "estratto": "Sabato 5 dicembre, a Marudo, la prima serata di Vampiri a Tavola: quattro portate, quattro agli, il cuoco Alessandro Lochi e il Gran Vampiro.",
-  "immagine": "/articoli/img/vampiri-a-tavola-copertina-800.webp"
  }
 ]
