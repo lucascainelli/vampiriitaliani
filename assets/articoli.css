@@ -193,3 +193,28 @@
 .condividi a.chip.fb, .condividi a.chip.fb:hover { background: #1877f2; color: #fff; }
 .condividi button.chip.copia, .condividi button.chip.copia:hover { background: var(--parchment); color: #111; }
 .condividi .chip:hover { filter: brightness(1.1); }
+
+/* leggibilità: testata dell'articolo, menu, tag e schede più grandi e contrastati */
+nav { background: #16090a; border-bottom: 2px solid var(--blood-bright); }
+.nav-brand { font-size: 1.15rem; font-weight: 700; }
+.nav-links a { color: var(--parchment); }
+.briciole { font-size: .85rem; font-weight: 700; letter-spacing: .08em; line-height: 2.4; color: var(--gold); margin-bottom: 1.4rem; }
+.briciole a { color: var(--gold-light); }
+.briciole a[href*="/categoria/"] { display: inline-block; line-height: 1.4; background: var(--blood); color: #fff; padding: .45rem .9rem; border-radius: 999px; }
+.articolo h1 { margin-bottom: 1rem; }
+.articolo h1::after { content: ''; display: block; width: 90px; height: 4px; margin: 1.1rem auto 0; background: var(--blood-bright); }
+.articolo-meta { font-family: 'EB Garamond', serif; font-size: 1.2rem; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--parchment); gap: .25rem .7rem; margin-bottom: 1.8rem; }
+.articolo-meta .sep { color: var(--gold-light); opacity: 1; font-size: .8rem; }
+.copertina img { border: 2px solid var(--gold); }
+.sommario { color: var(--gold-light); }
+.articolo-tag .chip { font-size: .85rem; font-weight: 700; letter-spacing: .06em; color: var(--gold-light); border-color: var(--gold); opacity: 1; }
+.card { border-color: rgba(201,168,76,.55); }
+.card-meta { font-size: .8rem; font-weight: 700; letter-spacing: .08em; color: var(--gold-light); opacity: 1; }
+.card-title { font-size: 1.3rem; }
+.card-excerpt { font-size: 1.15rem; color: var(--parchment); }
+.altri h2 { font-size: 1.1rem; font-weight: 700; color: var(--gold-light); }
+@media (max-width: 780px) {
+  .pagina { padding-top: 5.5rem; }
+  .articolo-meta .sep:nth-last-child(2) { display: none; }
+  .articolo-meta span:last-child { flex-basis: 100%; text-align: center; }
+}
