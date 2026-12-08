@@ -20,7 +20,7 @@ const SRC = 'contenuti/articoli';
 
 const args = process.argv.slice(2);
 const conEsempi = args.includes('--con-esempi');
-const chiaro = true; // corpo dell'articolo su pannello color pergamena, nero come sui libri
+const chiaro = args.includes('--chiaro'); // corpo dell'articolo su pannello color pergamena
 const out = args.includes('--out') ? args[args.indexOf('--out') + 1] : '.';
 const OUT_ART = path.join(out, 'articoli');
 
