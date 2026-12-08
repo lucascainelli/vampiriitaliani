@@ -25,7 +25,7 @@ Altrove KFC lo scrive senza imbarazzo:
 - **Aglio** nella salsa Original Recipe di Colonel's Burger, Colonel's Sandwich e Colonel's Red, in mezzo a spezie e origano.
 - **Purea d'aglio** nella salsa affumicata di Doom Burger, Doom Fries e Green Smoky Majo Dip.
 - **Aglio** nel pesto della Focaccia Italiana, nella salsa allo yogurt delle Patatine Kebab e nelle palline di ceci del Falafel.
-- **"Aglio spezie"** nelle salse barbecue: una dicitura che somiglia a un refuso per "aglio, spezie".
+- Nelle salse barbecue si legge **"aglio spezie"**, senza virgola: sembra un refuso per "aglio, spezie".
 
 Nessuna di queste voci riporta una percentuale.
 
