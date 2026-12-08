@@ -4,6 +4,8 @@ data: 2026-12-08
 categorie: ["Etichette e mercato"]
 tag: ["aglio", "kfc", "etichette", "fast food", "ingredienti"]
 sommario: "L'aglio KFC è dichiarato quasi ovunque tranne che nella Ricetta Originale, dove undici erbe e spezie si riducono in etichetta a una parola sola."
+copertina: aglio-kfc-testa-spicchi.jpg
+alt_copertina: "Una testa d'aglio e tre spicchi su un tavolo di legno scuro, con un bicchiere d'acqua, cracker e un foglio di appunti"
 ---
 KFC ha costruito decenni di marketing su un segreto: le undici erbe e spezie del Colonnello, la ricetta nella cassaforte di Louisville. Io sono andato a leggere cosa c'è scritto in etichetta. Il Libro degli Ingredienti di KFC Italia è pubblico, un unico PDF aggiornato al 23 novembre 2026. Ci ho cercato l'aglio.
 
