@@ -185,3 +185,11 @@
   .puntata-testo { font-size: 1.3rem; }
   .puntata-foto { width: calc(100% + 2.8rem); margin: -1.7rem -1.4rem .6rem; aspect-ratio: 16 / 10; }
 }
+
+/* pulsanti di condivisione pieni, ben visibili sul fondo scuro */
+.condividi span { font-size: .9rem; font-weight: 700; color: var(--parchment); }
+.condividi .chip { font-family: system-ui, sans-serif; font-size: .95rem; font-weight: 700; letter-spacing: 0; text-transform: none; padding: .85rem .3rem; border: 0; border-radius: 8px; color: #fff; }
+.condividi a.chip.wa, .condividi a.chip.wa:hover { background: #25d366; color: #06240f; }
+.condividi a.chip.fb, .condividi a.chip.fb:hover { background: #1877f2; color: #fff; }
+.condividi button.chip.copia, .condividi button.chip.copia:hover { background: var(--parchment); color: #111; }
+.condividi .chip:hover { filter: brightness(1.1); }

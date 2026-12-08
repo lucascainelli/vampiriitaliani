@@ -208,6 +208,7 @@ ${extraHead}
 ${NAV(sezione)}
 ${corpo}
 ${FOOTER}
+<script>(function(){try{var q=new URLSearchParams(location.search).get('wab');if(q==='1')localStorage.setItem('wab','1');if(q==='0')localStorage.removeItem('wab');if(localStorage.getItem('wab')&&/Android/i.test(navigator.userAgent))document.querySelectorAll('.condividi .wa').forEach(function(a){a.href='intent://send/'+new URL(a.href).search+'#Intent;scheme=whatsapp;package=com.whatsapp.w4b;end';a.removeAttribute('target')})}catch(e){}})()</script>
 </body>
 </html>
 `;
@@ -245,9 +246,9 @@ function elenco({ titolo, sottotitolo, eyebrow, articoli, categorie, attiva, url
 function boxShare(a) {
   const url = encodeURIComponent(SITO + a.url), t = encodeURIComponent(a.titolo);
   return `<div class="condividi"><span>Condividi</span>
-<a class="chip" href="https://www.facebook.com/sharer/sharer.php?u=${url}" target="_blank" rel="noopener">Facebook</a>
-<a class="chip" href="https://wa.me/?text=${t}%20${url}" target="_blank" rel="noopener">WhatsApp</a>
-<button type="button" class="chip" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='Copiato!'})">Copia link</button>
+<a class="chip fb" href="https://www.facebook.com/sharer/sharer.php?u=${url}" target="_blank" rel="noopener">Facebook</a>
+<a class="chip wa" href="https://wa.me/?text=${t}%20${url}" target="_blank" rel="noopener">WhatsApp</a>
+<button type="button" class="chip copia" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='Copiato!'})">Copia link</button>
 </div>`;
 }
 
