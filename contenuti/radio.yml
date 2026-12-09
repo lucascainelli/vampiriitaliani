@@ -2,11 +2,10 @@
 # Per aggiungerne una: copia un blocco "- data: ..." e incollalo SOTTO "puntate:", in cima alla lista.
 # Istruzioni complete in LEGGIMI-radio.md.
 puntate:
-  - data: 2026-12-09
-    foto: /assets/radio/2026-12-09.jpg
+  - data: 2026-12-16
     ora: "17.35"
-    titolo: "Aglio, come ti cucino? Luca Scainelli ci svela i segreti dalla padella alla bagna caoda"
-    descrizione: "Come si cuoce l'aglio senza perderne i profumi? Luca Scainelli lo racconta in tre mosse, il coltello, il fuoco e il tempo, poi passa alla bagna caoda piemontese e alla versione dei Vampiri Italiani: lo stesso aglio, cotto nel fojot e crudo grattugiato a tavola."
+    titolo: "L'aglio delle feste: Luca Scainelli porta l'aglio sulla tavola di Natale e Capodanno"
+    descrizione: "Al cenone l'aglio non lo invita mai nessuno. Luca Scainelli gli fa posto dalla mezzanotte fino al dolce: la spaghettata aglio, olio e peperoncino dopo il brindisi di Capodanno, l'aglio nero, dolce e quasi balsamico (e non fermentato), e il cioccolatino dei Vampiri Italiani con il cuore di crema di aglio nero."
   - data: 2026-12-02
     foto: /assets/radio/2026-12-02.jpg
     titolo: "Non tutti gli agli sono uguali: Luca Scainelli ci svela i segreti dell'Aglio di Voghiera DOP"
