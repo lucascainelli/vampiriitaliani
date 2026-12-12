@@ -183,6 +183,21 @@
 
   .footer-links a:hover { color: var(--gold); }
 
+  .footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 1.4rem;
+    margin: 1.4rem 0;
+  }
+  .footer-social a {
+    display: inline-flex;
+    color: inherit;
+    opacity: 0.55;
+    transition: opacity 0.3s ease, color 0.3s ease;
+  }
+  .footer-social a:hover, .footer-social a:focus-visible { opacity: 1; color: var(--gold, #C9A84C); }
+  .footer-social svg { display: block; width: 20px; height: 20px; }
+
   .footer-copy {
     font-family: 'EB Garamond', serif;
     font-size: 0.9rem;
