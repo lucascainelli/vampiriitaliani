@@ -2,6 +2,9 @@
 # Per aggiungerne una: copia un blocco "- data: ..." e incollalo SOTTO "puntate:", in cima alla lista.
 # Istruzioni complete in LEGGIMI-radio.md.
 puntate:
+  - data: 2026-12-22
+    titolo: "Regali insoliti all'aglio: Luca Scainelli tra aglio nero spalmabile, tessera dei Vampiri e La Gilda"
+    descrizione: "Che cosa regalare a Natale a chi ama l'aglio? Luca Scainelli propone l'aglio nero spalmabile, le teste di aglio DOP con un biglietto che racconta il territorio, la tessera sostenitore dei Vampiri Italiani e un posto alla Gilda, il corso online dei Vampiri Italiani: la prima serata, «Nero e crudo», è giovedì 11 febbraio. In chiusura due consigli: niente frigorifero, e carta al posto della plastica."
   - data: 2026-12-16
     ora: "17.35"
     titolo: "L'aglio delle feste: Luca Scainelli porta l'aglio sulla tavola di Natale e Capodanno"
