@@ -13,7 +13,7 @@ Per questo nasce la Gilda, il corso online dei Vampiri Italiani. Un'ora in video
 
 ## La prima serata: «Nero e crudo»
 
-**Giovedì 11 febbraio 2027, dalle 20:00 alle 21:00**, in videocollegamento. Conduce il Gran Maestro Luca Scainelli.
+**Giovedì 11 febbraio 2027, dalle 20:00 alle 21:00**, in videocollegamento. Conduce il Gran Vampiro Luca Scainelli.
 
 Prima l'aglio nero, poi quello crudo. Due modi opposti di essere aglio: uno morbido, scuro, quasi dolce; l'altro pungente, croccante, vivo. Assaggiarli uno dopo l'altro è il modo più rapido per capire quanto lo stesso bulbo possa cambiare.
 
