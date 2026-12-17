@@ -1,7 +1,6 @@
 ---
 titolo: "Aglio Philadelphia: in Spagna c'è, in Italia no"
-data: 2026-12-17
-bozza: true
+data: 2026-12-22
 categorie: ["Etichette e mercato"]
 tag: ["aglio", "philadelphia", "etichette", "grande distribuzione", "ingredienti", "formaggi spalmabili", "jalapeño"]
 sommario: "Lo stesso formaggio spalmabile, lo stesso nome, ricette diverse. L'aglio Philadelphia è nel nome in America, Regno Unito e Francia, nascosto sotto le «erbe» in Spagna e Germania. In Italia non c'è."
