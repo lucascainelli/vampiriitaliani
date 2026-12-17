@@ -47,7 +47,13 @@ La vaschetta in copertina l'ho comprata in Italia: Philadelphia Fantasie **Jalap
 
 Nella versione al jalapeño venduta in Germania, Austria, Francia e Svizzera l'etichetta dice: formaggio, siero di latte, jalapeño 5,5%, peperoni verdi 5%, sale, addensanti, zucchero, aceto, succo di limone. Aglio, nemmeno lì.
 
-E il gusto all'aglio non è invendibile. Nei discount e tra i marchi meno famosi le creme spalmabili aglio ed erbe ci sono, e le compra chi le vuole. In Svizzera la linea economica di Migros, M-Budget, ha un formaggio fresco "erbe & aglio". Il grande marchio, da noi, ha scelto altro.
+E il gusto all'aglio non è invendibile. Altri formaggi spalmabili lo mettono nel nome da decenni:
+
+- **Boursin** (gruppo Bel), il cui gusto storico è aglio ed erbe fini: in una vaschetta da 150 grammi aglio ed erbe sono all'1,8%.
+- **Tartare** (gruppo Savencia), nato nel 1964 in Dordogna proprio come "ail & fines herbes", aglio ed erbe fini. Aglio ed erbe insieme fanno circa il 2,6%.
+- **Cantadou** (gruppo Bel), con la versione aglio ed erbe; quella svedese "extra aglio" lo dichiara all'1,3%.
+
+Nella Svizzera italiana si trovano tutti e tre con il nome tradotto: "Boursin ail & fines alle erbe", "Tartare formaggio fresco alle erbette e all'aglio", "Cantadou erbe aromatiche e aglio". E lì anche la linea economica di Migros, M-Budget, ha un formaggio fresco "erbe & aglio". Il grande marchio, da noi, ha scelto altro.
 
 ## Dove non l'ho trovato
 
@@ -75,6 +81,7 @@ Non è un complotto. È un'idea di mercato: che l'italiano, l'aglio, lo voglia i
 - Spagna: [Finas hierbas su Alcampo](https://www.compraonline.alcampo.es/products/philadelphia-queso-con-finas-hierbas-para-untar-philadelphia-original-150-g/90009)
 - Italia: [Erbe Mediterranee su Despar](https://shop.despar.com/spesa-consegna-domicilio/66023/prodotto/philadelphia-philadelphia-formaggio-fresco-spalmabile-con-erbe-mediterranee-150-g-234213) e [Coop](https://coopacasa.coopetruria.coop.it/salumi-e-formaggi/formaggi-confezionati/formaggi-spalmabili/1214672.html)
 - Jalapeño: Open Food Facts, [Philadelphia Jalapeño](https://world.openfoodfacts.org/product/7622210951663); [M-Budget erbe & aglio](https://migipedia.migros.ch/it/m-budget-formaggio-fresco-erbe-aglio) su Migros
+- Boursin: Open Food Facts, [Boursin aglio & erbe](https://ch-it.openfoodfacts.org/product/3175460000017/formaggio-aglio-erbe-boursin); Tartare: [Savencia](https://savencia.com/en/marque/tartare/), [scheda prodotto](https://www.miaspesa.it/index.php/spesa/salumi-formaggi/marca/30177-tartare-alle-erbe-fini.html) e [Coop Svizzera](https://www.coop.ch/it/prodotti-alimentari/latticini-uova/formaggi-confezionati/formaggi-freschi-mozzarella/formaggi-freschi-formaggi-spalmabili/tartare-formaggio-fresco-alle-erbette-e-all-aglio/p/4011282); Cantadou: [Migros](https://migipedia.migros.ch/it/cantadou-formaggio-fresco-erbe-aromatiche-e-aglio?community=qanda) e Open Food Facts, [Extra vitlök](https://world.openfoodfacts.org/product/3073781032932)
 - Australia: [Woolworths](https://www.woolworths.com.au/shop/productdetails/477997)
 
 Etichette lette a dicembre 2026. Le ricette cambiano: se trovate un Philadelphia all'aglio in Italia, mandateci la foto.
