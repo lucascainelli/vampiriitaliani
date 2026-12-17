@@ -3,8 +3,10 @@ titolo: "Aglio Philadelphia: in Spagna c'è, in Italia no"
 data: 2026-12-17
 bozza: true
 categorie: ["Etichette e mercato"]
-tag: ["aglio", "philadelphia", "etichette", "grande distribuzione", "ingredienti", "formaggi spalmabili"]
+tag: ["aglio", "philadelphia", "etichette", "grande distribuzione", "ingredienti", "formaggi spalmabili", "jalapeño"]
 sommario: "Lo stesso formaggio spalmabile, lo stesso nome, ricette diverse. L'aglio Philadelphia è nel nome in America, Regno Unito e Francia, nascosto sotto le «erbe» in Spagna e Germania. In Italia non c'è."
+copertina: philadelphia-fantasie-jalapeno.jpg
+alt_copertina: "Una vaschetta di Philadelphia Fantasie Jalapeño, «leggermente piccante», su un tavolo bianco"
 ---
 Philadelphia è venduto in più di cento paesi, dice Mondelēz. Stessa scritta, stessa confezione argentata, stesso formaggio bianco. Ma appena si esce dalla versione classica, ogni paese ha la sua ricetta. Io sono andato a leggere le etichette dei gusti salati, paese per paese. Ci ho cercato l'aglio.
 
@@ -39,6 +41,14 @@ L'aglio non c'è. Al suo posto c'è la cipolla.
 
 Gli "aromi naturali" non dicono cosa contengono, quindi un aroma d'aglio non si può escludere. Ma aglio come ingrediente, quello che in Spagna sta davanti al sale, in Italia non è scritto. E in nessun supermercato online italiano ho trovato un Philadelphia con l'aglio nel nome.
 
+## Il jalapeño sì, l'aglio no
+
+La vaschetta in copertina l'ho comprata in Italia: Philadelphia Fantasie **Jalapeño**, "leggermente piccante". Il peperoncino messicano ce l'abbiamo. L'aglio no.
+
+Nella versione al jalapeño venduta in Germania, Austria, Francia e Svizzera l'etichetta dice: formaggio, siero di latte, jalapeño 5,5%, peperoni verdi 5%, sale, addensanti, zucchero, aceto, succo di limone. Aglio, nemmeno lì.
+
+E il gusto all'aglio non è invendibile. Nei discount e tra i marchi meno famosi le creme spalmabili aglio ed erbe ci sono, e le compra chi le vuole. In Svizzera la linea economica di Migros, M-Budget, ha un formaggio fresco "erbe & aglio". Il grande marchio, da noi, ha scelto altro.
+
 ## Dove non l'ho trovato
 
 - **Australia**: nelle vaschette snack "alle erbe" vendute da Woolworths c'è erba e cipolla, non aglio. Un gusto all'aglio non l'ho trovato.
@@ -48,7 +58,7 @@ Per gli altri paesi non ho trovato etichette affidabili e preferisco non scriver
 
 ## La morale
 
-Nel paese dell'aglio di Voghiera, dell'aglio di Sulmona, dell'aglio rosso di Nubia, la multinazionale del formaggio spalmabile ha deciso che l'aglio non serve. Gli spagnoli lo trovano sotto il nome "erbe", i francesi e gli inglesi sulla confezione, i tedeschi in tutte e due le maniere. Agli italiani tocca la cipolla.
+Nel paese dell'aglio di Voghiera, dell'aglio di Sulmona, dell'aglio rosso di Nubia, la multinazionale del formaggio spalmabile ha deciso che l'aglio non serve. Gli spagnoli lo trovano sotto il nome "erbe", i francesi e gli inglesi sulla confezione, i tedeschi in tutte e due le maniere. Agli italiani tocca la cipolla, e un peperoncino messicano.
 
 Non è un complotto. È un'idea di mercato: che l'italiano, l'aglio, lo voglia in padella e non sul pane. Noi Vampiri pensiamo che si sbaglino. Ma per ora, per un Philadelphia all'aglio, bisogna passare il confine.
 
@@ -64,6 +74,7 @@ Non è un complotto. È un'idea di mercato: che l'italiano, l'aglio, lo voglia i
 - Austria: [Kräuter su Gurkerl](https://www.gurkerl.at/en-AT/12832-philadelphia-herbs)
 - Spagna: [Finas hierbas su Alcampo](https://www.compraonline.alcampo.es/products/philadelphia-queso-con-finas-hierbas-para-untar-philadelphia-original-150-g/90009)
 - Italia: [Erbe Mediterranee su Despar](https://shop.despar.com/spesa-consegna-domicilio/66023/prodotto/philadelphia-philadelphia-formaggio-fresco-spalmabile-con-erbe-mediterranee-150-g-234213) e [Coop](https://coopacasa.coopetruria.coop.it/salumi-e-formaggi/formaggi-confezionati/formaggi-spalmabili/1214672.html)
+- Jalapeño: Open Food Facts, [Philadelphia Jalapeño](https://world.openfoodfacts.org/product/7622210951663); [M-Budget erbe & aglio](https://migipedia.migros.ch/it/m-budget-formaggio-fresco-erbe-aglio) su Migros
 - Australia: [Woolworths](https://www.woolworths.com.au/shop/productdetails/477997)
 
 Etichette lette a dicembre 2026. Le ricette cambiano: se trovate un Philadelphia all'aglio in Italia, mandateci la foto.
