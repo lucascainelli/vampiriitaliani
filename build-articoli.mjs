@@ -330,7 +330,7 @@ function puntataHTML(p, futura) {
     : '';
   return `<article class="puntata${futura ? ' futura' : ''}">
     ${p.foto ? `<img class="puntata-foto" src="${esc(p.foto)}" alt="" loading="lazy">` : ''}
-    <div class="puntata-data"><time datetime="${dataISO(p.data)}">${futura ? 'In onda il ' : ''}${dataIT(p.data)}</time></div>
+    <div class="puntata-data"><time datetime="${dataISO(p.data)}">${futura ? 'In onda il ' : ''}${dataIT(p.data)}</time>${futura && p.ora ? ` · ore ${esc(p.ora)}` : ''}</div>
     <div class="puntata-corpo">
       <h2 class="puntata-titolo">${esc(p.titolo)}</h2>
       ${p.descrizione ? `<p class="puntata-testo">${esc(p.descrizione)}</p>` : ''}
