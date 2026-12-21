@@ -1,5 +1,13 @@
 [
  {
+  "titolo": "Nasce la Gilda: l'aglio si studia assaggiando",
+  "url": "/articoli/la-gilda-nero-e-crudo/",
+  "data": "2026-12-21",
+  "dataIT": "21 dicembre 2026",
+  "estratto": "La Gilda è il corso online dei Vampiri Italiani. Prima serata giovedì 11 febbraio: aglio nero e aglio crudo, uno accanto all'altro. Venti posti, riservati ai tesserati.",
+  "immagine": "/articoli/img/gilda-nero-e-crudo-800.webp"
+ },
+ {
   "titolo": "Aglio, olio e peperoncino: servono le misure",
   "url": "/articoli/aglio-olio-peperoncino-servono-le-misure/",
   "data": "2026-12-15",
@@ -14,13 +22,5 @@
   "dataIT": "8 dicembre 2026",
   "estratto": "L'aglio KFC è dichiarato quasi ovunque tranne che nella Ricetta Originale, dove undici erbe e spezie si riducono in etichetta a una parola sola.",
   "immagine": "/articoli/img/aglio-kfc-testa-spicchi-800.webp"
- },
- {
-  "titolo": "L'aglio in onda",
-  "url": "/articoli/l-aglio-in-onda/",
-  "data": "2026-12-05",
-  "dataIT": "5 dicembre 2026",
-  "estratto": "Ogni settimana, su Radio Dimensione Suono Soft, i Vampiri Italiani portano l'aglio a Segreti in Tavola, con Francesca Romana Barberini.",
-  "immagine": "/articoli/img/vampiri-in-radio-segreti-in-tavola-800.webp"
  }
 ]
