@@ -300,7 +300,9 @@
 
   /* MENU DA TELEFONO: pulsante con tre righe che apre la lista delle voci */
   .nav-toggle { display: none; }
-  @media (max-width: 780px) {
+  /* fino a 1240px le voci non stanno in una riga: vale anche per i tablet */
+  @media (max-width: 1240px) {
+    .nav-links { display: none; }
     nav .lang-switcher { margin-left: auto; }
     .nav-toggle { display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 42px; height: 36px; margin-left: .8rem; padding: 0 9px; background: transparent; border: 1px solid var(--gold); cursor: pointer; }
     .nav-toggle span { display: block; height: 2px; background: var(--gold); transition: transform .25s, opacity .25s; }
@@ -311,4 +313,7 @@
     nav.aperto .nav-links { display: flex; flex-direction: column; gap: 0; position: absolute; top: 100%; left: 0; right: 0; margin: 0; padding: .4rem 1.5rem 1.2rem; background: #0a0a0a; border-bottom: 1px solid rgba(201,168,76,.35); max-height: calc(100vh - 70px); overflow-y: auto; }
     nav.aperto .nav-links li + li { border-top: 1px solid rgba(201,168,76,.15); }
     nav.aperto .nav-links a { display: block; padding: 1rem 0; font-size: .9rem; letter-spacing: .2em; color: var(--parchment); }
+  }
+  @media (min-width: 600px) and (max-width: 1240px) {
+    nav.aperto .nav-links a { font-size: 1.15rem; }
   }
