@@ -251,3 +251,20 @@ nav {
   margin: 0.8rem 0 0.7rem; transition: color 0.25s;
 }
 .journal-item-desc { color: var(--ink-soft); line-height: 1.65; font-size: 1.05rem; }
+
+/* ---------- TABLET READING (same query as assets/articoli.css) ---------- */
+@media (min-width: 600px) and (max-width: 1180px) and (min-height: 500px), (min-width: 600px) and (min-height: 500px) and (pointer: coarse) {
+  .article-standfirst { font-size: 1.6rem; }
+  .article-byline { font-size: 0.9rem; }
+  .article-body { max-width: 50rem; font-size: 1.7rem; line-height: 1.65; font-weight: 500; }
+  .article-body h2 { font-size: 1.8rem; }
+  .pull { font-size: 1.8rem; }
+  .data-table { font-size: 1.3rem; }
+  .data-table caption, .data-table th { font-size: 0.9rem; letter-spacing: 0.08em; }
+  .data-table td:first-child { font-size: 1rem; }
+  .spec { font-size: 1.45rem; }
+  .spec-title { font-size: 0.9rem; }
+  .article-end { max-width: 50rem; }
+  .article-end p { font-size: 1.4rem; }
+  .journal-return { font-size: 0.9rem; }
+}

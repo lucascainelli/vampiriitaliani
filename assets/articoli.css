@@ -227,3 +227,27 @@ nav { background: #16090a; border-bottom: 2px solid var(--blood-bright); }
 .filtri { gap: .55rem; margin-bottom: 2rem; }
 .filtri a { font-family: 'EB Garamond', serif; font-size: 1.15rem; font-weight: 700; letter-spacing: 0; text-transform: none; background: var(--parchment); color: #111; border: 2px solid var(--parchment); border-radius: 999px; padding: .5rem 1.1rem; }
 .filtri a:hover, .filtri a.attivo { background: var(--gold-light); border-color: var(--gold-light); color: #111; }
+
+/* lettura da tablet, in verticale e in orizzontale: testo più grande del telefono, perché si tiene più lontano.
+   L'altezza minima esclude i telefoni girati in orizzontale; "coarse" comprende i tablet grandi e non i computer. */
+@media (min-width: 600px) and (max-width: 1180px) and (min-height: 500px), (min-width: 600px) and (min-height: 500px) and (pointer: coarse) {
+  .articolo { max-width: 760px; }
+  .articolo h1 { font-size: 2.6rem; }
+  .testo { font-size: 1.75rem; line-height: 1.65; font-weight: 500; }
+  .sommario { font-size: 1.7rem; font-weight: 500; }
+  .testo blockquote { font-size: 1.7rem; }
+  .testo h2 { font-size: 1.9rem; }
+  .testo h3 { font-size: 1.55rem; }
+  .testo table { font-size: 1.35rem; }
+  .testo th { font-size: 1rem; letter-spacing: .06em; }
+  .testo figcaption, .copertina figcaption { font-size: 1.3rem; color: rgba(245,240,232,.75); }
+  .briciole { font-size: 1rem; }
+  .articolo-meta { font-size: 1.4rem; }
+  .articolo-tag .chip { font-size: 1rem; }
+  .condividi span { font-size: 1.05rem; }
+  .condividi .chip { font-size: 1.1rem; }
+  .invito p { font-size: 1.5rem; }
+  .altri .card-meta { font-size: .95rem; }
+  .altri .card-title { font-size: 1.45rem; }
+  .altri .card-excerpt { font-size: 1.35rem; }
+}
