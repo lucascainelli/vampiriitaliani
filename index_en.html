@@ -1671,9 +1671,9 @@
 
     <form id="newsletter-form" class="reveal" target="brevo-target" method="POST"
       action="https://22635c60.sibforms.com/serve/MUIFANtYofu4SpPlf3EYcNXg7BAHNLt6eZIB8OkfupnoAgMYeXoY5lA4bYU79DJi3Ug9mMrZ019Iyyn4QO7w1tt3rpN-IfuwVR_TqChKy6MsRPVl89AA-FHChlzzrUPT1LeqaGsziQ0JlOUH1RIohF5wwjoDWpcj3FtXc2COf7L6Li2MhynTkI-8KDGXmc-Eyy3pXKdm6s6eFAWo6Q=="
-      style="display:flex; gap:0; max-width:480px; margin:0 auto;">
+      style="display:flex; flex-wrap:wrap; gap:0; max-width:480px; margin:0 auto;">
       <input type="email" name="EMAIL" required placeholder="Your email"
-        style="flex:1; padding:0.9rem 1.2rem; background:rgba(255,255,255,0.05);
+        style="flex:1; min-width:0; padding:0.9rem 1.2rem; background:rgba(255,255,255,0.05);
                border:1px solid var(--gold); border-right:none; color:var(--parchment);
                font-family:'EB Garamond',serif; font-size:1rem; outline:none;
                border-radius:0;">
@@ -1683,11 +1683,15 @@
                letter-spacing:0.15em; cursor:pointer; white-space:nowrap; border-radius:0;">
         SUBSCRIBE
       </button>
+      <!-- Cloudflare Turnstile: Brevo rifiuta l'invio senza questa verifica -->
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAHHb7_KfP6vpZPZw" data-theme="dark" data-size="flexible" data-language="en"
+        style="flex:0 0 100%; margin-top:1rem;"></div>
       <!-- Hidden fields required by Brevo (their absence was causing the blank screen) -->
       <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"
         style="position:absolute; left:-9999px;" aria-hidden="true">
       <input type="hidden" name="locale" value="en">
     </form>
+    <p id="newsletter-errore" role="alert" style="display:none; color:var(--gold-light); font-size:0.95rem; margin-top:1rem;">Please wait for the anti-bot check, then try again.</p>
 
     <!-- In-page confirmation message -->
     <p id="newsletter-success" class="reveal"
@@ -1704,7 +1708,15 @@
   (function () {
     var form = document.getElementById('newsletter-form');
     if (!form) return;
-    form.addEventListener('submit', function () {
+    form.addEventListener('submit', function (e) {
+      var token = form.querySelector('[name="cf-turnstile-response"]');
+      var errore = document.getElementById('newsletter-errore');
+      if (!token || !token.value) {
+        e.preventDefault();
+        errore.style.display = 'block';
+        return;
+      }
+      errore.style.display = 'none';
       setTimeout(function () {
         document.getElementById('newsletter-success').style.display = 'block';
         document.getElementById('newsletter-note').style.display = 'none';
@@ -1713,6 +1725,7 @@
     });
   })();
 </script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <!-- FINE NEWSLETTER -->
 
 <!-- FONDATORE -->
