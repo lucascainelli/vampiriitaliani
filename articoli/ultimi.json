@@ -1,5 +1,13 @@
 [
  {
+  "titolo": "Un vampiro entra solo se lo inviti",
+  "url": "/articoli/un-vampiro-entra-solo-se-lo-inviti/",
+  "data": "2027-01-01",
+  "dataIT": "1 gennaio 2027",
+  "estratto": "A scuola, in cantina, in Comune, a tavola o a casa vostra: nel 2027 i Vampiri Italiani vanno dove li chiamano",
+  "immagine": "/articoli/img/toc-toc-vampiro-alla-porta-800.webp"
+ },
+ {
   "titolo": "Aglio Philadelphia: in Spagna c'è, in Italia no",
   "url": "/articoli/aglio-philadelphia-dove-c-e-e-dove-no/",
   "data": "2026-12-22",
@@ -14,13 +22,5 @@
   "dataIT": "21 dicembre 2026",
   "estratto": "La Gilda è il corso online dei Vampiri Italiani. Prima serata giovedì 11 febbraio: aglio nero e aglio crudo, uno accanto all'altro. Venti posti, riservati ai tesserati.",
   "immagine": "/articoli/img/gilda-nero-e-crudo-800.webp"
- },
- {
-  "titolo": "Aglio, olio e peperoncino: servono le misure",
-  "url": "/articoli/aglio-olio-peperoncino-servono-le-misure/",
-  "data": "2026-12-15",
-  "dataIT": "15 dicembre 2026",
-  "estratto": "Uno spicchio d'aglio non vuol dire nulla. Per l'aglio, olio e peperoncino perfetto bisogna pesare tutto. Dalle prove di Vampiri Italiani.",
-  "immagine": "/articoli/img/aglio-olio-peperoncino-misure-800.webp"
  }
 ]
